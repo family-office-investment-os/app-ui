@@ -1,0 +1,7 @@
+﻿node_modules/
+dist/
+.env*
+*.vault.json
+*personal*
+*.csv
+!sample_*.csv
