@@ -1,0 +1,92 @@
+/* Family Office Decision OS — Dual-Theme Design System Tokens (Phase 3B) */
+
+:root,
+[data-theme="command"] {
+  --fo-canvas: #0e1522;
+  --fo-surface: #162033;
+  --fo-surface-elevated: #1d2a42;
+  --fo-border: #283652;
+  --fo-text-primary: #f8fafc;
+  --fo-text-secondary: #94a3b8;
+  --fo-text-muted: #64748b;
+  --fo-accent-gold: #c5a059;
+  --fo-accent-emerald: #10b981;
+  --fo-accent-cobalt: #3b82f6;
+  --fo-accent-amber: #f59e0b;
+  --fo-accent-crimson: #ef4444;
+  --fo-header-bg: #0b111d;
+  --fo-header-text: #f8fafc;
+  --fo-badge-bg: rgba(197, 160, 89, 0.14);
+}
+
+[data-theme="boardroom"] {
+  --fo-canvas: #f8fafc;
+  --fo-surface: #ffffff;
+  --fo-surface-elevated: #f1f5f9;
+  --fo-border: #e2e8f0;
+  --fo-text-primary: #0b2545;
+  --fo-text-secondary: #334155;
+  --fo-text-muted: #64748b;
+  --fo-accent-gold: #b8860b;
+  --fo-accent-emerald: #047857;
+  --fo-accent-cobalt: #1d4ed8;
+  --fo-accent-amber: #b45309;
+  --fo-accent-crimson: #991b1b;
+  --fo-header-bg: #0b2545;
+  --fo-header-text: #ffffff;
+  --fo-badge-bg: rgba(184, 134, 11, 0.12);
+}
+
+.fo-canvas {
+  background-color: var(--fo-canvas);
+  color: var(--fo-text-primary);
+}
+
+.fo-surface {
+  background-color: var(--fo-surface);
+  border-color: var(--fo-border);
+  color: var(--fo-text-primary);
+}
+
+.fo-surface-elevated {
+  background-color: var(--fo-surface-elevated);
+  border-color: var(--fo-border);
+}
+
+.fo-text-secondary {
+  color: var(--fo-text-secondary);
+}
+
+.fo-text-muted {
+  color: var(--fo-text-muted);
+}
+
+.fo-gold {
+  color: var(--fo-accent-gold);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Automatic Boardroom Conversion in Print Mode */
+@media print {
+  :root,
+  [data-theme="command"],
+  [data-theme="boardroom"] {
+    --fo-canvas: #ffffff !important;
+    --fo-surface: #ffffff !important;
+    --fo-surface-elevated: #f8fafc !important;
+    --fo-border: #cbd5e1 !important;
+    --fo-text-primary: #0b2545 !important;
+    --fo-text-secondary: #334155 !important;
+    --fo-text-muted: #475569 !important;
+    --fo-accent-gold: #b8860b !important;
+    --fo-accent-emerald: #047857 !important;
+    --fo-accent-cobalt: #1d4ed8 !important;
+    --fo-accent-amber: #b45309 !important;
+    --fo-accent-crimson: #991b1b !important;
+    --fo-header-bg: #0b2545 !important;
+    --fo-header-text: #ffffff !important;
+  }
+}

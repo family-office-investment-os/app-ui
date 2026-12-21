@@ -5,3 +5,5 @@ dist/
 *personal*
 *.csv
 !sample_*.csv
+
+coverage/
